@@ -1,0 +1,28 @@
+{
+  "project": "Fictional Internal API Review",
+  "scope": [
+    "Fictional staging API specification",
+    "Authentication configuration notes"
+  ],
+  "observations": [
+    {
+      "asset": "Staging API",
+      "category": "authentication",
+      "description": "Service-to-service access restrictions need confirmation.",
+      "evidence": "Architecture review note: service identity controls need confirmation.",
+      "source": "Internal architecture review note"
+    },
+    {
+      "asset": "Build pipeline",
+      "category": "patch",
+      "description": "A dependency maintenance status is unconfirmed.",
+      "evidence": "Inventory entry requires vendor lifecycle confirmation.",
+      "source": "Example component inventory"
+    },
+    {
+      "asset": "Admin dashboard",
+      "category": "configuration",
+      "description": "The approved access baseline is missing from the review record."
+    }
+  ]
+}
